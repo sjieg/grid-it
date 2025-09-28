@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:18-alpine
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres:/var/lib/postgresql/data
+      - .:/project
+    environment:
+      POSTGRES_PASSWORD: postgrespassword
+      POSTGRES_DB: grid-it-dev
+
+  redis:
+    image: redis:8-alpine
+    ports:
+      - 6380:6380
+    volumes:
+      - redis:/data
+
+volumes:
+  postgres:
+  redis:

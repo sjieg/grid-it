@@ -1,0 +1,19 @@
+{
+  "all": {
+    "sourceCodeDir": "app/frontend",
+    "watchAdditionalPaths": []
+  },
+  "development": {
+    "autoBuild": true,
+    "publicOutputDir": "vite-dev",
+    "buildCacheDir": "tmp/vite-dev-cache",
+    "build": {
+      "sourcemap": "inline"
+    }
+  },
+  "test": {
+    "autoBuild": true,
+    "publicOutputDir": "vite-test",
+    "buildCacheDir": "tmp/vite-test-cache"
+  }
+}

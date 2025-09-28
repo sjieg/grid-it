@@ -1,0 +1,27 @@
+{
+  "name": "grid-it",
+  "version": "1.0.0",
+  "description": "This README would normally document whatever steps are necessary to get the application up and running.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "vite-plugin-rails": "^0.5.0",
+    "vite-plugin-restart": "^1.0.0"
+  },
+  "devDependencies": {
+    "rollup": "^4.52.3",
+    "sass-embedded": "^1.93.2",
+    "vite": "^6.3.6",
+    "vite-plugin-ruby": "^5.1.1"
+  },
+  "packageManager": "yarn@4.2.2+sha512.c44e283c54e02de9d1da8687025b030078c1b9648d2895a65aab8e64225bfb7becba87e1809fc0b4b6778bbd47a1e2ab6ac647de4c5e383a53a7c17db6c3ff4b"
+}
